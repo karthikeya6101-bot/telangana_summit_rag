@@ -149,10 +149,4 @@ It demonstrates the practical implementation of Hybrid RAG by combining semantic
 
 ## 👨‍💻 Developed By
 
-**Revanth**
-
-Python Full Stack Developer | AI & Machine Learning Enthusiast
-
----
-
-⭐ If you find this project interesting, feel free to explore and improve it!
+** Karthikeya **
